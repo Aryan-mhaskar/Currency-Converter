@@ -1,16 +1,101 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 💱 Currency Converter
 
-Currently, two official plugins are available:
+A responsive Currency Converter application built using React.js and Tailwind CSS. This application allows users to convert amounts between different currencies using exchange rate data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Screenshots
 
-## React Compiler
+![Currency Converter](./screenshots/currency-converter.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Convert between multiple currencies.
+- Fetch currency exchange rates using an API.
+- Swap source and target currencies.
+- Select currencies from dropdown menus.
+- Responsive user interface.
+- Reusable InputBox component.
+- Custom React Hook for fetching currency information.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- Tailwind CSS
+- Vite
+- React Hooks (useState, useEffect, useCallback, useId)
+- Currency Exchange Rate API
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── InputBox.jsx
+│   └── index.js
+├── hooks/
+│   └── useCurrencyInfo.js
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aryan-mhaskar/Currency-Converter.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Currency-Converter
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Open in browser
+
+```text
+http://localhost:5173
+```
+
+## 📖 How to Use
+
+1. Enter the amount you want to convert.
+2. Select the source currency.
+3. Select the target currency.
+4. Click the **Swap** button to switch currencies.
+5. Click the **Convert** button to get the converted amount.
+
+## 🎯 Learning Outcomes
+
+- Understanding React functional components.
+- Managing state using `useState`.
+- Handling side effects using `useEffect`.
+- Understanding function memoization using `useCallback`.
+- Using `useId` to generate unique IDs.
+- Creating reusable components.
+- Building custom React Hooks.
+- Fetching API data.
+- Styling components using Tailwind CSS.
+
+## 👨‍💻 Author
+
+**Aryan Mhaskar**
+
+---
+
+⭐ If you like this project, don't forget to give it a star!
