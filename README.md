@@ -5,7 +5,7 @@ A responsive Currency Converter application built using React.js and Tailwind CS
 
 ## 📸 Screenshots
 
-![Currency Converter](./screenshots/currency-converter.png)
+![Currency Converter](./screenshots/Currency-Converter.png)
 
 ## 🚀 Features
 
